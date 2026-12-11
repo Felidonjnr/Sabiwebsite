@@ -1,25 +1,15 @@
 # Sabi Marketing Website
 
-This repository contains the standalone Sabi public marketing website source package.
+A responsive, single-page public landing website for Sabi. The published page is at the repository root (`index.html`) and uses plain HTML, CSS and JavaScript, so it can be hosted directly with GitHub Pages or deployed to any static hosting provider.
 
-## Source package
+## Preview locally
 
-Download `sabi-marketing-website.zip` from this repository and extract it. The runnable Vite project is in `sabi-marketing-website/website/`.
+Open `index.html` in a browser, or run a local static server from the repository root.
 
-## Local development
+## Deploy with GitHub Pages
 
-```bash
-cd sabi-marketing-website/website
-npm install
-npm run dev
-```
+In repository Settings → Pages, choose **Deploy from a branch**, select `main`, and choose the `/ (root)` folder. Save to publish the site.
 
-## Production build
+## Before launch
 
-```bash
-npm run build
-```
-
-For Vercel, set the Root Directory to `sabi-marketing-website/website`, Build Command to `npm run build`, and Output Directory to `dist`.
-
-The Google Play and APK destinations are intentionally configurable and remain disabled until official release URLs are supplied. The marketing site is separate from the learner application.
+The Google Play and APK buttons are intentionally disabled until official release destinations are confirmed. Add the verified store and APK links before public launch. The page avoids invented reviews, ratings, download counts, prices or score guarantees.
